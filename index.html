@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Spider Web QR Generator</title>
+		<link rel="stylesheet" href="style.css" />
+		<script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.1/build/qrcode.min.js"></script>
+	</head>
+	<body>
+		<header class="hero">
+			<div class="hero-content">
+				<h1>Spider Web QR</h1>
+				<p>Weave your links into a web.</p>
+			</div>
+		</header>
+
+		<section>
+			<div class="spiderweb-card">
+				<div class="input-group">
+					<label for="urlInput">Enter URL</label>
+					<input type="text" id="urlInput" placeholder="https://example.com" />
+				</div>
+
+				<div class="input-group">
+					<label for="logoInput">Upload Logo (Optional)</label>
+					<input type="file" id="logoInput" accept="image/*" />
+				</div>
+
+				<div class="input-group">
+					<label for="colorInput">QR Color (Foreground)</label>
+					<input type="color" id="colorInput" value="#a51918" />
+				</div>
+
+				<div class="input-group">
+					<label for="bgColorInput">Background Color</label>
+					<input type="color" id="bgColorInput" value="#ffffff" />
+				</div>
+
+				<div class="input-group">
+					<label for="shapeInput">Module Shape</label>
+					<select
+						id="shapeInput"
+						style="
+							width: 100%;
+							padding: 10px;
+							border-radius: 6px;
+							border: 1px solid #ddd;
+							background: #f8f9fa;
+						"
+					>
+						<option value="square">Square (Classic)</option>
+						<option value="circle">Dots (Rounded)</option>
+					</select>
+				</div>
+
+				<button id="generateBtn">Weave Web (Generate)</button>
+
+				<div id="qrContainer">
+					<canvas id="qrCanvas"></canvas>
+				</div>
+
+				<button id="downloadBtn" style="display: none">Download QR</button>
+			</div>
+		</section>
+
+		<script src="script.js"></script>
+	</body>
+</html>
